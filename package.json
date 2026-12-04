@@ -1,6 +1,6 @@
 {
   "name": "mcp-claude-hackernews",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Model Context Protocol server for Hacker News using Claude Desktop",
   "author": {
     "name": "Iván Luna",

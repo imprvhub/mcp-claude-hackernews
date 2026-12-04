@@ -144,7 +144,7 @@ const api = new HackerNewsAPI();
 let lastStoriesList: FormattedStory[] = [];
 
 const server = new Server(
-  { name: 'mcp-claude-hackernews', version: '0.2.0' },
+  { name: 'mcp-claude-hackernews', version: '0.2.1' },
   { capabilities: { tools: {} } }
 );
 

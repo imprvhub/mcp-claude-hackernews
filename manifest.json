@@ -2,7 +2,7 @@
   "manifest_version": "0.2",
   "name": "mcp-claude-hackernews",
   "display_name": "Hacker News MCP",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Browse, search and read Hacker News from Claude.",
   "long_description": "A Model Context Protocol server for Hacker News. Lists the newest, top and best stories, searches the archive by keyword through the Algolia HN Search API, fetches a single story, and reads a thread's top-level comments with HTML entities decoded.",
   "author": {
